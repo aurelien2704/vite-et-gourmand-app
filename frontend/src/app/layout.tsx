@@ -3,8 +3,8 @@ import "./globals.css";
 
 
 export const metadata: Metadata = {
-  title: "",
-  description: "",
+  title: "Vite & Gourmand - Traiteur à Bordeaux",
+  description: "Traiteur bordelais pour tous vos événements : Anniversaires, mariages, séminaires d'entreprise, Noël, Pâques, ...",
 };
 
 export default function RootLayout({
